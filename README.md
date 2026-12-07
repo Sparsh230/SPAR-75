@@ -29,5 +29,16 @@ Cad Model Assembly(Plateless Mount):
 
 Onshape cadlink
 case- https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/b8a7330e042334b5719d3513?renderMode=0&uiState=6b16ec153f75ef399b62f772
+
+
+
 Pcb-  https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/36300112e07b9212b983cee5?renderMode=0&uiState=6b16ec3c3f75ef399b62f7b6
+
+
+
 asssembly - https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/1678a5db37693918dd95e20c?renderMode=0&uiState=6b16ec513f75ef399b62f7e4
+
+
+<img width="771" height="303" alt="Screenshot 2026-12-07 213518" src="https://github.com/user-attachments/assets/f92791d8-46f7-4ea2-bfb4-38fa8791d528" />
+
+Another image of the case:D
