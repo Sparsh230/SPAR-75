@@ -2,7 +2,6 @@
 A 75% keyboard 
 
 Schmetic:
-<img width="1061" height="727" alt="Screenshot 2026-11-22 154142" src="https://github.com/user-attachments/assets/5fda9feb-27ba-4a21-a692-4a497391b6fd" />
 
 Keyboard matricks:
 <img width="1240" height="612" alt="Screenshot 2026-11-22 154156" src="https://github.com/user-attachments/assets/8a662aaa-b36d-4838-ab92-9fb029306f50" />
