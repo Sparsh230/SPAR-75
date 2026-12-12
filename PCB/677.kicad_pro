@@ -524,9 +524,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../../SPAR KICAD/",
+      "plot": "pcb/PCB - Copy/",
       "specctra_dsn": "",
-      "step": "../../SPAR KICAD/659.step",
+      "step": "../../SPAR KICAD",
       "vrml": ""
     },
     "page_layout_descr_file": ""
