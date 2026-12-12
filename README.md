@@ -33,15 +33,15 @@ Cad Model Assembly(Plateless Mount):
 
 
 Onshape cadlink
-case- https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/b8a7330e042334b5719d3513?renderMode=0&uiState=6b16ec153f75ef399b62f772
+case- https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/b8a7330e042334b5719d3513?renderMode=0&uiState=6b1da93e9360958e6866fd33
 
 
 
-Pcb-  https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/36300112e07b9212b983cee5?renderMode=0&uiState=6b16ec3c3f75ef399b62f7b6
+Pcb-  
+https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/85fc9b87732dd56ca2ef9cb3?renderMode=0&uiState=6b1da96c9360958e6866fda9
 
 
-
-asssembly - https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/1678a5db37693918dd95e20c?renderMode=0&uiState=6b16ec513f75ef399b62f7e4
+asssembly - https://cad.onshape.com/documents/6ad4952e451f02a8d1abee4b/w/3169748ac76ecc72dc435a1a/e/a2f9642ca452dd8d6d152a3a?renderMode=0&uiState=6b1da9a19360958e6866fdbe
 
 
 <img width="771" height="303" alt="Screenshot 2026-12-07 213518" src="https://github.com/user-attachments/assets/f92791d8-46f7-4ea2-bfb4-38fa8791d528" />
