@@ -11,7 +11,9 @@ Keyboard matricks:
 
 PCB:
 
-<img width="1438" height="510" alt="Screenshot 2026-12-13 012636" src="https://github.com/user-attachments/assets/df0f7e2c-a0b5-4978-a167-584b6dba8adc" />
+
+<img width="1438" height="510" alt="Screenshot 2026-12-13 012636" src="https://github.com/user-attachments/assets/b2139320-da2a-44a3-9773-9f55c537b0b3" />
+
 
 
 
@@ -23,7 +25,9 @@ PCB:
 
 
 Cad Model Assembly(Plateless Mount):
-<img width="1333" height="542" alt="Screenshot 2026-12-07 211626" src="https://github.com/user-attachments/assets/1fb1208f-fef8-478a-8d53-5efdb628346b" />
+
+<img width="1035" height="442" alt="Screenshot 2026-12-13 013420" src="https://github.com/user-attachments/assets/69c661c3-96ff-4ac9-926d-370aafa4fcae" />
+
 
 
 
