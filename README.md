@@ -11,7 +11,8 @@ Keyboard matricks:
 
 PCB:
 
-<img width="1385" height="497" alt="Screenshot 2026-12-07 213536" src="https://github.com/user-attachments/assets/980d5871-86e1-479f-883e-5be3c9efb9a2" />
+<img width="1438" height="510" alt="Screenshot 2026-12-13 012636" src="https://github.com/user-attachments/assets/df0f7e2c-a0b5-4978-a167-584b6dba8adc" />
+
 
 
 3D model:
