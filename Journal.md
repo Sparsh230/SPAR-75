@@ -1,3 +1,11 @@
+---
+title: "SPAR-75"
+github: "https://github.com/Sparsh230/SPAR-75"
+description: " A 75% MECHANICAL KEYBOARD "
+created_at: "2026-10-06"
+total_time: "73h 6m"
+---
+
 
 ---
 title: "SPAR-75"
@@ -8,6 +16,7 @@ total_time: "25h 12m"
 ---
 
 # October 6, 2026: MADE THE SPAR-75 LAYOUT IN KEYBOARD LAYOUT EDITOR
+<!-- fabricate:entry 5619 -->
 
 10/06/2026
 1st day-
@@ -22,13 +31,15 @@ Total time spent - 1 hour
 **Total time spent: 30m**
 
 # October 19, 2026: MADE THE SCHEMATIC OF KEYBOARD MATRICS
+<!-- fabricate:entry 5620 -->
 
 ![](https://fabricate.hackclub-assets.com/01985f594a90fd4d0c54fb855a8f9f2d8ca66df8406651ffe35f36baae2fe7e3/image-png/Screenshot%202026-10-19%20004308.png)
   MADE 12 COLUMNS AND 7 ROWS FOR SPAR 75 ,I THINK IT WILL BE THE BEST OPEN SOURCE MECHANICAL KEYBOARD BEC IT IS SPAR-75 NOT UR ORDINARY KEYBOARD ,USED KI CAD FOR THE SCHMETAIC
 
 **Total time spent: 2h**
 
-# October 19, 2026: Made new schmetics
+# October 19, 2026 (entry 2): Made new schmetics
+<!-- fabricate:entry 5621 -->
 
 DAY-2
 
@@ -53,7 +64,8 @@ this is the best thing i am crating its fun make and this keyboard will be my fi
 
 **Total time spent: 3h**
 
-# October 22, 2026: REASSIGNING THE SCHMETIC 
+# October 22, 2026: REASSIGNING THE SCHMETIC
+<!-- fabricate:entry 5622 -->
 
 DAY 3 ![](https://fabricate.hackclub-assets.com/7e7453b4a297688d52d140b0a29c3526eed3dc3f5982c23b126a7b1c6b4246d3/image-png/Screenshot%202026-10-22%20221737.png)
   CHANGED THE VALUE OF SCHMETIC ,CHANGE SWITCH LOCATION ACC TO THE KEYBOARD LAYOUT AND THERE ARE 6 ROWS AND 16 COLUNM TOTAL KEYS-84  ,FIRST TIME MAKING HARDWARE FOR YSWS MADE A MACROPAD BEFORE BUT WITHOUT MATRICKS AND IT IS FUN TO MAKE IT WILL TOOK ME AROUND 10H MORE TO COMPLETE THE PCB + I AM PRO IN CAD SO EASILY CAN MAKE A CASE
@@ -68,6 +80,7 @@ TOTAL TIME 3HOUR 21M
 **Total time spent: 3h 12m**
 
 # November 3, 2026: Routed the PCB
+<!-- fabricate:entry 5623 -->
 
 week-2
 
@@ -96,6 +109,7 @@ total time i spent: around 7.5h but selected 6.7 because sixsevenn!!!!!
 **Total time spent: 6h 42m**
 
 # November 4, 2026: BOM
+<!-- fabricate:entry 5624 -->
 
 Making BOM
 exported the pcb into a gerber file 
@@ -131,6 +145,7 @@ Total 125$
 **Total time spent: 1h**
 
 # November 22, 2026: Made the firmware
+<!-- fabricate:entry 5625 -->
 
 Finnaly made the firmware for SPAR-75
 i have used QMK Firmware,and i learned from youtube how to make a firmare
@@ -141,7 +156,8 @@ then i solved the the proble,solving problem took me 1.5h and the firmware is no
 
 **Total time spent: 4h**
 
-# November 22, 2026: Made KEYBOARD CASE  (PLATELESS MOUNT)
+# November 22, 2026 (entry 2): Made KEYBOARD CASE (PLATELESS MOUNT)
+<!-- fabricate:entry 5626 -->
 
 finnaly made the keyboard case
 i used onshape for cad 
@@ -162,6 +178,7 @@ assembled
 **Total time spent: 1h 48m**
 
 # December 7, 2026: added holes
+<!-- fabricate:entry 5627 -->
 
 added the mounting holes as per the reviewer
 2 Hole are at the side and 2 under the spacebar to make it cool
@@ -186,7 +203,6 @@ idk why in github it is showing copilot as contributor i only used vs code chat 
 
 and i have'nt added switches bec it will took many hours as i have to mannuly add and place it acc to pcb so sorry i have'nt added the 3d model of switch
 
-**Total time spent: 3h**
 ---
 title: "SPAR-75"
 github: "https://github.com/Sparsh230/SPAR-75"
@@ -195,7 +211,9 @@ created_at: "2026-10-06"
 total_time: "47h 36m"
 ---
 
-# October 6, 2026: MADE THE SPAR-75 LAYOUT IN KEYBOARD LAYOUT EDITOR
+**Total time spent: 3h**
+
+# October 6, 2026 (entry 2): MADE THE SPAR-75 LAYOUT IN KEYBOARD LAYOUT EDITOR
 <!-- fabricate:entry 162 -->
 
 10/06/2026
@@ -208,7 +226,7 @@ the selected key in the image will will be rotartry encoder
 
 **Total time spent: 30m**
 
-# October 19, 2026: MADE THE SCHEMATIC OF KEYBOARD MATRICS
+# October 19, 2026 (entry 3): MADE THE SCHEMATIC OF KEYBOARD MATRICS
 <!-- fabricate:entry 664 -->
 
 ![](https://fabricate.hackclub-assets.com/01985f594a90fd4d0c54fb855a8f9f2d8ca66df8406651ffe35f36baae2fe7e3/image-png/Screenshot%202026-10-19%20004308.png)
@@ -216,7 +234,7 @@ the selected key in the image will will be rotartry encoder
 
 **Total time spent: 2h**
 
-# October 19, 2026 (entry 2): Made new schmetics
+# October 19, 2026 (entry 4): Made new schmetics
 <!-- fabricate:entry 685 -->
 
 DAY-2
@@ -242,7 +260,7 @@ this is the best thing i am crating its fun make and this keyboard will be my fi
 
 **Total time spent: 3h**
 
-# October 22, 2026: REASSIGNING THE SCHMETIC
+# October 22, 2026 (entry 2): REASSIGNING THE SCHMETIC
 <!-- fabricate:entry 1035 -->
 
 DAY 3 ![](https://fabricate.hackclub-assets.com/7e7453b4a297688d52d140b0a29c3526eed3dc3f5982c23b126a7b1c6b4246d3/image-png/Screenshot%202026-10-22%20221737.png)
@@ -255,7 +273,7 @@ started at 7:00 PM
 
 **Total time spent: 3h 12m**
 
-# November 3, 2026: Routed the PCB
+# November 3, 2026 (entry 2): Routed the PCB
 <!-- fabricate:entry 2097 -->
 
 week-2
@@ -284,7 +302,7 @@ total time i spent: around 7.5h but selected 6.7 because sixsevenn!!!!!
 
 **Total time spent: 6h 42m**
 
-# November 4, 2026: BOM
+# November 4, 2026 (entry 2): BOM
 <!-- fabricate:entry 2104 -->
 
 Making BOM
@@ -320,7 +338,7 @@ Total 125$
 
 **Total time spent: 1h**
 
-# November 22, 2026: Made the firmware
+# November 22, 2026 (entry 3): Made the firmware
 <!-- fabricate:entry 3688 -->
 
 Finnaly made the firmware for SPAR-75
@@ -332,7 +350,7 @@ then i solved the the proble,solving problem took me 1.5h and the firmware is no
 
 **Total time spent: 4h**
 
-# November 22, 2026 (entry 2): Made KEYBOARD CASE (PLATELESS MOUNT)
+# November 22, 2026 (entry 4): Made KEYBOARD CASE (PLATELESS MOUNT)
 <!-- fabricate:entry 3689 -->
 
 finnaly made the keyboard case
@@ -362,7 +380,7 @@ total_time: "25h 12m"
 
 **Total time spent: 1h 48m**
 
-# October 6, 2026 (entry 2): MADE THE SPAR-75 LAYOUT IN KEYBOARD LAYOUT EDITOR
+# October 6, 2026 (entry 3): MADE THE SPAR-75 LAYOUT IN KEYBOARD LAYOUT EDITOR
 <!-- fabricate:entry 5076 -->
 
 10/06/2026
@@ -377,7 +395,7 @@ Total time spent - 1 hour
 
 **Total time spent: 30m**
 
-# October 19, 2026 (entry 3): MADE THE SCHEMATIC OF KEYBOARD MATRICS
+# October 19, 2026 (entry 5): MADE THE SCHEMATIC OF KEYBOARD MATRICS
 <!-- fabricate:entry 5077 -->
 
 ![](https://fabricate.hackclub-assets.com/01985f594a90fd4d0c54fb855a8f9f2d8ca66df8406651ffe35f36baae2fe7e3/image-png/Screenshot%202026-10-19%20004308.png)
@@ -385,7 +403,7 @@ Total time spent - 1 hour
 
 **Total time spent: 2h**
 
-# October 19, 2026 (entry 4): Made new schmetics
+# October 19, 2026 (entry 6): Made new schmetics
 <!-- fabricate:entry 5078 -->
 
 DAY-2
@@ -411,7 +429,7 @@ this is the best thing i am crating its fun make and this keyboard will be my fi
 
 **Total time spent: 3h**
 
-# October 22, 2026 (entry 2): REASSIGNING THE SCHMETIC
+# October 22, 2026 (entry 3): REASSIGNING THE SCHMETIC
 <!-- fabricate:entry 5079 -->
 
 DAY 3 ![](https://fabricate.hackclub-assets.com/7e7453b4a297688d52d140b0a29c3526eed3dc3f5982c23b126a7b1c6b4246d3/image-png/Screenshot%202026-10-22%20221737.png)
@@ -426,7 +444,7 @@ TOTAL TIME 3HOUR 21M
 
 **Total time spent: 3h 12m**
 
-# November 3, 2026 (entry 2): Routed the PCB
+# November 3, 2026 (entry 3): Routed the PCB
 <!-- fabricate:entry 5080 -->
 
 week-2
@@ -455,7 +473,7 @@ total time i spent: around 7.5h but selected 6.7 because sixsevenn!!!!!
 
 **Total time spent: 6h 42m**
 
-# November 4, 2026 (entry 2): BOM
+# November 4, 2026 (entry 3): BOM
 <!-- fabricate:entry 5081 -->
 
 Making BOM
@@ -491,7 +509,7 @@ Total 125$
 
 **Total time spent: 1h**
 
-# November 22, 2026 (entry 3): Made the firmware
+# November 22, 2026 (entry 5): Made the firmware
 <!-- fabricate:entry 5082 -->
 
 Finnaly made the firmware for SPAR-75
@@ -503,7 +521,7 @@ then i solved the the proble,solving problem took me 1.5h and the firmware is no
 
 **Total time spent: 4h**
 
-# November 22, 2026 (entry 4): Made KEYBOARD CASE (PLATELESS MOUNT)
+# November 22, 2026 (entry 6): Made KEYBOARD CASE (PLATELESS MOUNT)
 <!-- fabricate:entry 5083 -->
 
 finnaly made the keyboard case
@@ -524,7 +542,7 @@ assembled
 
 **Total time spent: 1h 48m**
 
-# December 7, 2026: added holes
+# December 7, 2026 (entry 2): added holes
 <!-- fabricate:entry 5075 -->
 
 added the mounting holes as per the reviewer
@@ -570,3 +588,18 @@ The stabilizers are in black colour with silver colour rod
 ![](https://fabricate.hackclub-assets.com/ff9edccd57a9c82645d1e869fe1ed588c77a5585e4e932f85a876a70a757417c/image-png/Screenshot%202026-12-09%20220432.png)
 
 **Total time spent: 12m**
+
+# December 13, 2026: done with changes
+<!-- fabricate:entry 6074 -->
+
+Done with changes the reviewer asked
+
+moved the pico to the edge
+rerouted pcb again and updated github files
+this is my first hardware btw and i am really excited to build it up and flex it to my friends
+
+![](https://fabricate.hackclub-assets.com/55c0e1d33f66b66e075956478cd836d1dbe652ea6703f5351ea0c39563586f59/image-png/Screenshot%202026-12-13%20013420.png)
+![](https://fabricate.hackclub-assets.com/d95cd6b863c6aaaedd09cc8976e9456226525288ddd29c8f4231bbf14f35d419/image-png/Screenshot%202026-12-13%20012636.png)
+
+**Total time spent: 18m**
+
