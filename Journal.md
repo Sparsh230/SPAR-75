@@ -3,7 +3,7 @@ title: "SPAR-75"
 github: "https://github.com/Sparsh230/SPAR-75"
 description: " A 75% MECHANICAL KEYBOARD "
 created_at: "2026-10-06"
-total_time: "73h 6m"
+total_time: "74h 6m"
 ---
 
 
@@ -602,4 +602,14 @@ this is my first hardware btw and i am really excited to build it up and flex it
 ![](https://fabricate.hackclub-assets.com/d95cd6b863c6aaaedd09cc8976e9456226525288ddd29c8f4231bbf14f35d419/image-png/Screenshot%202026-12-13%20012636.png)
 
 **Total time spent: 18m**
+
+# December 19, 2026: added hole for heatset
+<!-- fabricate:entry 6913 -->
+
+made the hole suitable for m3 heatset , the hole was already suitable for the heatset, the height was not not i extruded the case to make it suitable for heatset
+
+![](https://fabricate.hackclub-assets.com/8f6df7809b3f8ec971adfabd5b28a7b5238e879f98a7b5b72bb3d9191a6a09eb/image-png/Screenshot%202026-12-19%20184107.png)
+
+**Total time spent: 1h**
+
 
